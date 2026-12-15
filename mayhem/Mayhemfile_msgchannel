@@ -1,0 +1,10 @@
+project: savantenvs/dhewm3
+target: msgchannel
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/msgchannel/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_msgchannel
+    libfuzzer: true
+    timeout: 5

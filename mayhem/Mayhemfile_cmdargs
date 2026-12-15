@@ -1,0 +1,10 @@
+project: savantenvs/dhewm3
+target: cmdargs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/cmdargs/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cmdargs
+    libfuzzer: true
+    timeout: 5

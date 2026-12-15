@@ -1,0 +1,10 @@
+project: savantenvs/dhewm3
+target: mapfile
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/mapfile/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_mapfile
+    libfuzzer: true
+    timeout: 5

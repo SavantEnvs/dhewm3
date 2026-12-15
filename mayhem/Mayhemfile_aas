@@ -1,0 +1,10 @@
+project: savantenvs/dhewm3
+target: aas
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/aas/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_aas
+    libfuzzer: true
+    timeout: 5

@@ -1,0 +1,78 @@
+DewmAAS "1.07"
+
+0
+
+settings
+{
+	bboxes
+	{
+		(-24 -24 0)-(24 24 82)
+	}
+	usePatches = 0
+	writeBrushMap = 0
+	playerFlood = 0
+	allowSwimReachabilities = 0
+	allowFlyReachabilities = 1
+	fileExtension = "aas48"
+	gravity = (0 0 -1050)
+	maxStepHeight = 18
+	maxBarrierHeight = 32
+	maxWaterJumpHeight = 20
+	maxFallHeight = 64
+	minFloorCos = 0.7
+	tt_barrierJump = 100
+	tt_startCrouching = 100
+	tt_waterJump = 100
+	tt_startWalkOffLedge = 100
+}
+planes 2 {
+	0 ( 0 0 1 0 )
+	1 ( 0 0 -1 0 )
+}
+vertices 4 {
+	0 ( 0 0 0 )
+	1 ( 64 0 0 )
+	2 ( 64 64 0 )
+	3 ( 0 64 0 )
+}
+edges 5 {
+	0 ( 0 0 )
+	1 ( 0 1 )
+	2 ( 1 2 )
+	3 ( 2 3 )
+	4 ( 3 0 )
+}
+edgeIndex 4 {
+	0 ( 1 )
+	1 ( 2 )
+	2 ( 3 )
+	3 ( 4 )
+}
+faces 2 {
+	0 ( 0 0 0 0 0 0 )
+	1 ( 0 4 4 0 1 0 )
+}
+faceIndex 2 {
+	0 ( 0 )
+	1 ( 1 )
+}
+areas 2 {
+	0 ( 0 0 0 0 0 0 ) 0 {
+	}
+	1 ( 1 1 0 2 1 0 ) 0 {
+	}
+}
+nodes 2 {
+	0 ( 0 0 0 )
+	1 ( 0 -1 0 )
+}
+portals 1 {
+	0 ( 0 0 0 0 0 )
+}
+portalIndex 1 {
+	0 ( 0 )
+}
+clusters 2 {
+	0 ( 0 0 0 0 )
+	1 ( 2 2 0 0 )
+}

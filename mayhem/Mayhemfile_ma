@@ -1,0 +1,10 @@
+project: savantenvs/dhewm3
+target: ma
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/ma/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_ma
+    libfuzzer: true
+    timeout: 5

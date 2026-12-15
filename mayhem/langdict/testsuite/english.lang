@@ -1,0 +1,6 @@
+// strings
+{
+"#str_00001" "Hello"
+"#str_00002" "World \"quoted\""
+"#font_x" "skip"
+}

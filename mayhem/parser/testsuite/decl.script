@@ -1,0 +1,2 @@
+˜table foo { snap { 0, 1, 2 } }
+material textures/a { qer_editorimage "x.tga" { blend add map _white rgb 0.5 * sinTable[time] } }
